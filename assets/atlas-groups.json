@@ -124,6 +124,8 @@
   "counter_top",
   "diner_floor",
   "booth",
+  "booth_blue",
+  "booth_mint",
   "dine_table",
   "counter_front",
   "register",
@@ -264,13 +266,20 @@
  "裝潢": [
   "wallpaper_mint",
   "wallpaper_navy",
+  "wallpaper_sunset",
   "floor_wood",
   "floor_mint",
+  "floor_terrazzo",
   "neon_sign",
-  "jukebox"
+  "jukebox",
+  "lucky_cat",
+  "lucky_cat_2",
+  "trophy"
  ],
  "商店圖示": [
   "shop_grill",
+  "shop_steady",
+  "shop_oven",
   "shop_lamp",
   "shop_autofill",
   "shop_table"
