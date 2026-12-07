@@ -103,7 +103,9 @@
   "counter_steel",
   "counter_steel_edge",
   "grill_plate",
+  "grill_plate_steady",
   "bun_toaster",
+  "bun_toaster_steady",
   "fridge_drawer",
   "bun_crate",
   "warm_rack",
@@ -475,6 +477,7 @@
  "潛艇堡：設備": [
   "sub_tray",
   "sub_oven",
+  "sub_oven_fast",
   "sub_board",
   "knife",
   "sub_bin"
