@@ -44,7 +44,11 @@
   "bun_pair_raw",
   "bun_pair_toast",
   "bun_pair_dark",
-  "bun_pair_burnt"
+  "bun_pair_burnt",
+  "bun_mini_raw",
+  "bun_mini_toast",
+  "bun_mini_dark",
+  "bun_mini_burnt"
  ],
  "食材：配料": [
   "cheese",
@@ -106,11 +110,15 @@
   "grill_plate_steady",
   "bun_toaster",
   "bun_toaster_steady",
+  "bun_toaster4",
+  "bun_toaster4_steady",
   "fridge_drawer",
   "bun_crate",
   "warm_rack",
+  "warm_rack8",
   "heat_lamp",
   "bun_tray",
+  "bun_tray4",
   "trash_bin",
   "spatula"
  ],
@@ -282,6 +290,8 @@
   "shop_grill",
   "shop_steady",
   "shop_oven",
+  "shop_toaster",
+  "shop_rack",
   "shop_lamp",
   "shop_autofill",
   "shop_table"
