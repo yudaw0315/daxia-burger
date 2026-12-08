@@ -294,7 +294,8 @@
   "shop_rack",
   "shop_lamp",
   "shop_autofill",
-  "shop_table"
+  "shop_table",
+  "shop_girl"
  ],
  "油炸區：炸物": [
   "pile_nuggets_raw",
@@ -521,6 +522,10 @@
   "staff_back_register",
   "staff_back_give",
   "staff_face",
+  "girl_back_idle",
+  "girl_back_take",
+  "girl_back_give",
+  "girl_front",
   "hand_grab",
   "hand_point"
  ]
