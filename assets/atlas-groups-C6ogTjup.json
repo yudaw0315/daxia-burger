@@ -529,5 +529,19 @@
   "girl_front",
   "hand_grab",
   "hand_point"
+ ],
+ "地獄模式": [
+  "star_half",
+  "hell_mark",
+  "cup_critic",
+  "cup_chain",
+  "cup_rain",
+  "cup_feast",
+  "cup_weekend",
+  "cup_five",
+  "cup_fast",
+  "cup_menu",
+  "flame_sign",
+  "flame_sign_2"
  ]
 }
