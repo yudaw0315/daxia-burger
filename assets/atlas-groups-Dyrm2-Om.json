@@ -99,7 +99,6 @@
  "特效": [
   "fx_smoke",
   "fx_grease",
-  "fx_spark",
   "fx_white"
  ],
  "場景：煎台": [
@@ -133,60 +132,7 @@
   "booth_mint",
   "dine_table",
   "counter_front",
-  "register",
-  "service_bell"
- ],
- "客人": [
-  "npc_office_0",
-  "npc_office_1",
-  "npc_office_2",
-  "npc_office_3",
-  "npc_student_0",
-  "npc_student_1",
-  "npc_student_2",
-  "npc_student_3",
-  "npc_granny_0",
-  "npc_granny_1",
-  "npc_granny_2",
-  "npc_granny_3",
-  "npc_courier_0",
-  "npc_courier_1",
-  "npc_courier_2",
-  "npc_courier_3",
-  "npc_girl_0",
-  "npc_girl_1",
-  "npc_girl_2",
-  "npc_girl_3",
-  "npc_bob_0",
-  "npc_bob_1",
-  "npc_bob_2",
-  "npc_bob_3"
- ],
- "客人（新部件）": [
-  "npc_longhair_0",
-  "npc_longhair_1",
-  "npc_longhair_2",
-  "npc_longhair_3",
-  "npc_curly_0",
-  "npc_curly_1",
-  "npc_curly_2",
-  "npc_curly_3",
-  "npc_critic_0",
-  "npc_critic_1",
-  "npc_critic_2",
-  "npc_critic_3",
-  "npc_shades_0",
-  "npc_shades_1",
-  "npc_shades_2",
-  "npc_shades_3",
-  "npc_kid_0",
-  "npc_kid_1",
-  "npc_kid_2",
-  "npc_kid_3",
-  "npc_kid2_0",
-  "npc_kid2_1",
-  "npc_kid2_2",
-  "npc_kid2_3"
+  "register"
  ],
  "客人表情": [
   "face_neutral",
@@ -201,14 +147,9 @@
   "cup_lid",
   "straw",
   "cup_stack",
-  "lid_stack",
-  "straw_box",
   "ice_cube"
  ],
  "場景：出餐台": [
-  "wrap_sheet",
-  "wrap_flap_l",
-  "wrap_flap_r",
   "wrap_done",
   "sticker_red",
   "sticker_yellow",
@@ -220,7 +161,6 @@
   "bag_stack",
   "tray",
   "tray_stack",
-  "stapler",
   "pass_window",
   "counter_wood",
   "shelf_wood",
@@ -233,8 +173,7 @@
   "mini_tray"
  ],
  "場景：櫃台（客人）": [
-  "icon_alert",
-  "register_drawer"
+  "icon_alert"
  ],
  "介面": [
   "panel_paper",
@@ -299,26 +238,14 @@
   "pile_nuggets_golden",
   "pile_nuggets_dark",
   "pile_nuggets_burnt",
-  "portion_nuggets_raw",
-  "portion_nuggets_golden",
-  "portion_nuggets_dark",
-  "portion_nuggets_burnt",
   "pile_fries_raw",
   "pile_fries_golden",
   "pile_fries_dark",
   "pile_fries_burnt",
-  "portion_fries_raw",
-  "portion_fries_golden",
-  "portion_fries_dark",
-  "portion_fries_burnt",
   "pile_rings_raw",
   "pile_rings_golden",
   "pile_rings_dark",
   "pile_rings_burnt",
-  "portion_rings_raw",
-  "portion_rings_golden",
-  "portion_rings_dark",
-  "portion_rings_burnt",
   "nugget_raw",
   "nugget_golden",
   "nugget_dark",
@@ -399,13 +326,9 @@
  ],
  "食材：炸雞排（炸籃）": [
   "pile_fillet_raw",
-  "portion_fillet_raw",
   "pile_fillet_golden",
-  "portion_fillet_golden",
   "pile_fillet_dark",
-  "portion_fillet_dark",
-  "pile_fillet_burnt",
-  "portion_fillet_burnt"
+  "pile_fillet_burnt"
  ],
  "設備：醬料": [
   "bottle_mayo",
@@ -766,8 +689,6 @@
  "開場動畫：古代主角": [
   "intro_hero_stand",
   "intro_hero_sit",
-  "intro_hero_hold",
-  "intro_hero_bite",
   "intro_hero_fall_0",
   "intro_hero_fall_1",
   "intro_hero_fall_2",
@@ -792,7 +713,6 @@
   "intro_plaque",
   "intro_dan",
   "intro_dan_bitten",
-  "intro_dan_big",
   "intro_dan_big_bitten",
   "intro_fly_0",
   "intro_fly_1",
@@ -829,6 +749,15 @@
   "innw_strainer",
   "innw_flag",
   "innw_teaset",
-  "innw_gong"
+  "innw_gong",
+  "innw_chili",
+  "innw_garlic",
+  "innw_scroll_xs",
+  "innw_sausage",
+  "innw_strainer_s",
+  "innw_teashelf_s",
+  "innw_teacake",
+  "innw_lantern_s",
+  "innw_bell"
  ]
 }
