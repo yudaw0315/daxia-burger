@@ -762,5 +762,48 @@
   "pickup_inn",
   "pickup_sign",
   "abacus"
+ ],
+ "開場動畫：古代主角": [
+  "intro_hero_stand",
+  "intro_hero_sit",
+  "intro_hero_hold",
+  "intro_hero_bite",
+  "intro_hero_fall_0",
+  "intro_hero_fall_1",
+  "intro_hero_fall_2",
+  "intro_hero_down",
+  "intro_hero_down_1",
+  "intro_hero_down_2",
+  "intro_hero_lie",
+  "intro_hero_situp",
+  "intro_hero_palm"
+ ],
+ "開場動畫：閉關打坐": [
+  "intro_hero_meditate",
+  "intro_hero_meditate_hold",
+  "intro_hero_meditate_bite",
+  "intro_hero_meditate_sick",
+  "intro_hero_meditate_fall"
+ ],
+ "開場動畫：道具": [
+  "intro_cushion",
+  "intro_throne",
+  "intro_dais",
+  "intro_plaque",
+  "intro_dan",
+  "intro_dan_bitten",
+  "intro_dan_big",
+  "intro_dan_big_bitten",
+  "intro_fly_0",
+  "intro_fly_1",
+  "intro_phone",
+  "intro_phone_broken",
+  "intro_laptop",
+  "intro_laptop_crash",
+  "intro_resume",
+  "intro_hiring"
+ ],
+ "開場動畫：街景": [
+  "intro_street"
  ]
 }
