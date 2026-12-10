@@ -103,10 +103,6 @@
   "fx_white"
  ],
  "場景：煎台": [
-  "tile_steel",
-  "hood_edge",
-  "counter_steel",
-  "counter_steel_edge",
   "grill_plate",
   "grill_plate_steady",
   "bun_toaster",
@@ -125,14 +121,12 @@
  ],
  "場景：櫃台": [
   "wallpaper",
-  "wainscot",
   "window",
   "window_frame",
   "menu_board",
   "door",
   "door_frame",
   "open_sign",
-  "wall_lamp",
   "plant",
   "counter_top",
   "diner_floor",
@@ -230,9 +224,7 @@
   "tray_stack",
   "stapler",
   "pass_window",
-  "shelf_tile",
   "counter_wood",
-  "counter_wood_edge",
   "shelf_wood",
   "rail_wood",
   "pendant_lamp",
@@ -650,5 +642,30 @@
   "umbrella_1",
   "umbrella_2",
   "umbrella_3"
+ ],
+ "場景：廚房背景（客棧）": [
+  "inn_wall",
+  "inn_brick",
+  "inn_beam",
+  "inn_edge",
+  "inn_ctr_stone",
+  "inn_ctr_bamboo",
+  "inn_ctr_clay",
+  "inn_ctr_pine",
+  "inn_chili",
+  "inn_steamer",
+  "inn_fu",
+  "inn_round_window",
+  "inn_gourd"
+ ],
+ "場景：店面（客棧）": [
+  "inn_dining_beam",
+  "inn_wainscot",
+  "inn_lantern",
+  "inn_couplet_l",
+  "inn_couplet_r",
+  "pickup_inn",
+  "pickup_sign",
+  "abacus"
  ]
 }
