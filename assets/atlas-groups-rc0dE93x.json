@@ -805,5 +805,30 @@
  ],
  "開場動畫：街景": [
   "intro_street"
+ ],
+ "iPad 牆上掛飾": [
+  "innw_cord",
+  "innw_swag",
+  "innw_ball",
+  "innw_plaque",
+  "innw_plaque_hook",
+  "innw_palace",
+  "innw_plaque_k",
+  "innw_plaque_hook_k",
+  "innw_rail",
+  "innw_wok",
+  "innw_scroll_s",
+  "innw_scroll_l",
+  "innw_scroll_v",
+  "innw_basket",
+  "innw_cured",
+  "innw_sieve",
+  "innw_shelf_l",
+  "innw_shelf_s",
+  "innw_jar",
+  "innw_strainer",
+  "innw_flag",
+  "innw_teaset",
+  "innw_gong"
  ]
 }
