@@ -83,6 +83,7 @@
   "icon_chick_bacon",
   "icon_triple",
   "icon_fire_beef",
+  "icon_signature",
   "icon_sub_ham",
   "icon_sub_chicken",
   "icon_sub_tuna",
@@ -350,7 +351,14 @@
   "sticker_teal",
   "sticker_pink",
   "sticker_gold",
-  "sticker_black"
+  "sticker_black",
+  "sticker_signature",
+  "sticker_roll_signature"
+ ],
+ "食材：配料（招牌堡）": [
+  "ham",
+  "chicken_slice",
+  "tuna"
  ],
  "潛艇堡：麵包": [
   "sub_white_6",
