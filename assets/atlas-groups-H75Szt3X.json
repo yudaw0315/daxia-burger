@@ -79,6 +79,10 @@
   "icon_double",
   "icon_chicken",
   "icon_spicy",
+  "icon_duo",
+  "icon_chick_bacon",
+  "icon_triple",
+  "icon_fire_beef",
   "icon_sub_ham",
   "icon_sub_chicken",
   "icon_sub_tuna",
@@ -342,7 +346,11 @@
   "sticker_orange",
   "sticker_roll_orange",
   "sticker_purple",
-  "sticker_roll_purple"
+  "sticker_roll_purple",
+  "sticker_teal",
+  "sticker_pink",
+  "sticker_gold",
+  "sticker_black"
  ],
  "潛艇堡：麵包": [
   "sub_white_6",
