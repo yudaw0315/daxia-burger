@@ -126,8 +126,10 @@
   "wallpaper",
   "wainscot",
   "window",
+  "window_frame",
   "menu_board",
   "door",
+  "door_frame",
   "open_sign",
   "wall_lamp",
   "plant",
@@ -633,5 +635,11 @@
   "tiancan_down_0",
   "tiancan_down_1",
   "tiancan_down_2"
+ ],
+ "街景：路人的傘": [
+  "umbrella_0",
+  "umbrella_1",
+  "umbrella_2",
+  "umbrella_3"
  ]
 }
