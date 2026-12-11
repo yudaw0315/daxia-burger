@@ -84,6 +84,8 @@
   "icon_triple",
   "icon_fire_beef",
   "icon_signature",
+  "icon_signature2",
+  "icon_signature3",
   "icon_sub_ham",
   "icon_sub_chicken",
   "icon_sub_tuna",
@@ -353,7 +355,9 @@
   "sticker_gold",
   "sticker_black",
   "sticker_signature",
-  "sticker_roll_signature"
+  "sticker_roll_signature",
+  "sticker_signature2",
+  "sticker_signature3"
  ],
  "食材：配料（招牌堡）": [
   "ham",
