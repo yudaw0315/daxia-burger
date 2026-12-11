@@ -360,6 +360,15 @@
   "chicken_slice",
   "tuna"
  ],
+ "店面：二樓": [
+  "stairs",
+  "upstairs_sign",
+  "upstairs_lamp",
+  "upstairs_lamp_on"
+ ],
+ "商店": [
+  "shop_upstairs"
+ ],
  "潛艇堡：麵包": [
   "sub_white_6",
   "subo_white_6",
