@@ -755,6 +755,18 @@
  "開場動畫：街景": [
   "intro_street"
  ],
+ "劇情": [
+  "story_liu_stand",
+  "story_liu_point",
+  "story_liu_whip",
+  "story_liu_bowl",
+  "story_shades",
+  "story_noodle_shop",
+  "story_letter",
+  "story_bowl",
+  "story_flyer",
+  "story_plaque"
+ ],
  "iPad 牆上掛飾": [
   "innw_cord",
   "innw_swag",
