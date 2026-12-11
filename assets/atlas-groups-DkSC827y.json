@@ -371,7 +371,59 @@
   "upstairs_lamp_on"
  ],
  "商店": [
-  "shop_upstairs"
+  "shop_upstairs",
+  "shop_couplet_red",
+  "shop_couplet_gold",
+  "shop_couplet_ink",
+  "shop_couplet_neon"
+ ],
+ "店面：換款式": [
+  "booth_bamboo",
+  "table_wood",
+  "table_marble",
+  "table_rosewood",
+  "lantern_horse",
+  "lantern_horse_2",
+  "lantern_horse_3",
+  "lantern_horse_4",
+  "lantern_palace",
+  "lantern_bulb",
+  "couplet_gold_l",
+  "couplet_gold_r",
+  "couplet_ink_l",
+  "couplet_ink_r",
+  "couplet_neon_l",
+  "couplet_neon_r",
+  "wainscot_bamboo",
+  "wainscot_tile",
+  "wainscot_slat",
+  "potted_cactus",
+  "potted_bamboo",
+  "garland_spring",
+  "garland_moon",
+  "garland_xmas",
+  "garland_xmas_2",
+  "garland_summer"
+ ],
+ "店面：牆中掛飾": [
+  "deco_clock",
+  "deco_poster",
+  "deco_fan",
+  "deco_tv",
+  "deco_tv_2",
+  "deco_weapon_rack",
+  "deco_neon",
+  "deco_neon_2",
+  "deco_plaque"
+ ],
+ "店面：櫃台擺設": [
+  "deco_jars",
+  "deco_fan_e",
+  "deco_fan_e_2",
+  "deco_gacha",
+  "deco_xmas",
+  "deco_xmas_2",
+  "deco_bonsai"
  ],
  "潛艇堡：麵包": [
   "sub_white_6",
